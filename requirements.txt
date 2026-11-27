@@ -1,0 +1,4 @@
+mediapipe==0.10.13
+opencv-python==4.9.0.80
+numpy==1.26.4
+pandas==2.2.2

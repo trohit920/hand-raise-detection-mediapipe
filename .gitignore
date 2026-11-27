@@ -1,0 +1,83 @@
+# Model weights and serialized objects
+*.pt
+*.pth
+*.weights
+*.conv.*
+*.h5
+*.onnx
+*.pb
+*.tflite
+*.task
+*.rknn
+*.engine
+*.pkl
+*.pickle
+*.npy
+
+# Images, video, audio (README figures live in docs/ and are allowed back below)
+*.jpg
+*.jpeg
+*.png
+*.bmp
+*.tif
+*.avi
+*.mp4
+*.wav
+*.pcm
+*.mp3
+!docs/**
+
+# Datasets, training outputs, caches
+data/obj/
+dataset/
+datasets/
+safe/
+crop_images/
+runs/**/weights/
+*.cache
+*.trn
+transcripts*.txt
+
+# Build outputs, environments, vendor binaries
+build/
+dist/
+*.egg-info/
+venv/
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.vs/
+*.so
+*.so.*
+*.dll
+*.exe
+*.pyd
+
+# Archives and office documents
+*.zip
+*.7z
+*.hwp
+*.doc
+*.docx
+*.pptx
+*.xlsx
+*.xls
+*.pdf
+~$*
+
+# Secrets and local config
+.env
+*.key
+*.crt
+*.pem
+CLAUDE.md
+claude.md
+
+# Logs
+*.log
+
+# Local model files and outputs
+models/
+output/
+.pytest_cache/
